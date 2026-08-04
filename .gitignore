@@ -1,0 +1,18 @@
+# Environment variables (secret keys)
+.env
+
+# Virtual Environment
+venv/
+env/
+ENV/
+
+# Python Cache & Bytecode
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# IDE & OS settings
+.DS_Store
+.vscode/
+.idea/

@@ -1,0 +1,62 @@
+[2026-08-04 09:42:45] [ERROR] [trading_bot:cli.py:101]: Validation Error: Price is required for LIMIT orders.
+[2026-08-04 14:59:53] [INFO] [trading_bot:orders.py:51]: [MOCK] Executing LIMIT SELL order for 0.002 BTCUSDT
+[2026-08-04 14:59:53] [INFO] [trading_bot:orders.py:52]: [MOCK] Order placed successfully. Order ID: 3563127011 | Status: NEW
+[2026-08-04 14:59:59] [INFO] [trading_bot:orders.py:51]: [MOCK] Executing MARKET BUY order for 0.002 BTCUSDT
+[2026-08-04 14:59:59] [INFO] [trading_bot:orders.py:52]: [MOCK] Order placed successfully. Order ID: 5191358916 | Status: FILLED
+[2026-08-04 15:00:05] [INFO] [trading_bot:orders.py:51]: [MOCK] Executing LIMIT SELL order for 0.002 BTCUSDT
+[2026-08-04 15:00:05] [INFO] [trading_bot:orders.py:52]: [MOCK] Order placed successfully. Order ID: 6756759289 | Status: NEW
+[2026-08-04 15:00:12] [INFO] [trading_bot:orders.py:51]: [MOCK] Executing STOP_LIMIT BUY order for 0.002 BTCUSDT
+[2026-08-04 15:00:12] [INFO] [trading_bot:orders.py:52]: [MOCK] Order placed successfully. Order ID: 2344863056 | Status: NEW
+[2026-08-04 16:09:32] [INFO] [trading_bot:client.py:156]: Submitting MARKET BUY order for 0.002 BTCUSDT...
+[2026-08-04 16:09:32] [ERROR] [trading_bot:client.py:95]: Network failure during POST https://testnet.binancefuture.com/fapi/v1/order: <urlopen error [Errno 8] nodename nor servname provided, or not known>
+[2026-08-04 16:09:32] [ERROR] [trading_bot:cli.py:136]: Network Error: Failed to communicate with Binance Futures Testnet: <urlopen error [Errno 8] nodename nor servname provided, or not known>
+[2026-08-04 16:09:40] [INFO] [trading_bot:orders.py:51]: [MOCK] Executing MARKET BUY order for 0.002 BTCUSDT
+[2026-08-04 16:09:40] [INFO] [trading_bot:orders.py:52]: [MOCK] Order placed successfully. Order ID: 5430927216 | Status: FILLED
+[2026-08-04 16:09:51] [INFO] [trading_bot:orders.py:51]: [MOCK] Executing LIMIT SELL order for 0.002 BTCUSDT
+[2026-08-04 16:09:51] [INFO] [trading_bot:orders.py:52]: [MOCK] Order placed successfully. Order ID: 5586755015 | Status: NEW
+[2026-08-04 16:10:55] [INFO] [trading_bot:orders.py:51]: [MOCK] Executing LIMIT SELL order for 0.002 BTCUSDT
+[2026-08-04 16:10:55] [INFO] [trading_bot:orders.py:52]: [MOCK] Order placed successfully. Order ID: 6592147070 | Status: NEW
+[2026-08-04 16:11:20] [INFO] [trading_bot:client.py:166]: Submitting MARKET BUY order for 0.002 BTCUSDT...
+[2026-08-04 16:11:20] [ERROR] [trading_bot:cli.py:140]: Unexpected error: No module named 'requests'
+Traceback (most recent call last):
+  File "/Users/sri_tanmay_16/.gemini/antigravity/scratch/trading_bot/cli.py", line 117, in main
+    response = execute_order(
+        symbol=validated["symbol"],
+    ...<5 lines>...
+        mock=args.mock
+    )
+  File "/Users/sri_tanmay_16/.gemini/antigravity/scratch/trading_bot/bot/orders.py", line 72, in execute_order
+    order_response = client.place_futures_order(
+        symbol=validated_params["symbol"],
+    ...<4 lines>...
+        stop_price=validated_params["stop_price"]
+    )
+  File "/Users/sri_tanmay_16/.gemini/antigravity/scratch/trading_bot/bot/client.py", line 167, in place_futures_order
+    res = self._request("POST", "/fapi/v1/order", signed=True, params=params)
+  File "/Users/sri_tanmay_16/.gemini/antigravity/scratch/trading_bot/bot/client.py", line 87, in _request
+    import requests
+ModuleNotFoundError: No module named 'requests'
+[2026-08-04 16:11:32] [INFO] [trading_bot:client.py:166]: Submitting LIMIT SELL order for 0.002 BTCUSDT...
+[2026-08-04 16:11:32] [ERROR] [trading_bot:cli.py:140]: Unexpected error: No module named 'requests'
+Traceback (most recent call last):
+  File "/Users/sri_tanmay_16/.gemini/antigravity/scratch/trading_bot/cli.py", line 117, in main
+    response = execute_order(
+        symbol=validated["symbol"],
+    ...<5 lines>...
+        mock=args.mock
+    )
+  File "/Users/sri_tanmay_16/.gemini/antigravity/scratch/trading_bot/bot/orders.py", line 72, in execute_order
+    order_response = client.place_futures_order(
+        symbol=validated_params["symbol"],
+    ...<4 lines>...
+        stop_price=validated_params["stop_price"]
+    )
+  File "/Users/sri_tanmay_16/.gemini/antigravity/scratch/trading_bot/bot/client.py", line 167, in place_futures_order
+    res = self._request("POST", "/fapi/v1/order", signed=True, params=params)
+  File "/Users/sri_tanmay_16/.gemini/antigravity/scratch/trading_bot/bot/client.py", line 87, in _request
+    import requests
+ModuleNotFoundError: No module named 'requests'
+[2026-08-04 16:12:34] [INFO] [trading_bot:orders.py:51]: [MOCK] Executing LIMIT SELL order for 0.002 BTCUSDT
+[2026-08-04 16:12:34] [INFO] [trading_bot:orders.py:52]: [MOCK] Order placed successfully. Order ID: 4416772730 | Status: NEW
+[2026-08-04 16:14:27] [INFO] [trading_bot:orders.py:51]: [MOCK] Executing LIMIT SELL order for 0.002 BTCUSDT
+[2026-08-04 16:14:27] [INFO] [trading_bot:orders.py:52]: [MOCK] Order placed successfully. Order ID: 2558320895 | Status: NEW
